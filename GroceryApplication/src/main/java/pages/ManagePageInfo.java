@@ -26,23 +26,27 @@ public WebDriver driver;
 	@FindBy(xpath="//button[@value='sr']")WebElement search;
 	@FindBy(xpath="//table[@class='table table-bordered table-hover table-sm']/tbody/tr[1]/td[1]")WebElement firstCellData;
 	
-	public void clickOnNewButton()
+	public ManagePageInfo clickOnNewButton()
 	{
 		newLink.click();
+		return this;
 	}
 	
-	public void enterTitle(String titleName)
+	public ManagePageInfo enterTitle(String titleName)
 	{
 		titleText.sendKeys(titleName);
+		return this;
 	}
 	
-	public void enterDescription(String titleName)
+	public ManagePageInfo enterDescription(String titleName)
 	{
 		description.sendKeys(titleName);
+		return this;
 	}
-	public void enterPage(String page)
+	public ManagePageInfo enterPage(String page)
 	{
 		pageText.sendKeys(page);
+		return this;
 	}
 	
 	public void uploadImageFile()
@@ -50,9 +54,10 @@ public WebDriver driver;
 		chooseFile.sendKeys("C:\\workspace\\GroceryApplication\\src\\test\\resources\\testImage.jpg");	
 	}
 	
-	public void clickOnSaveButton()
+	public ManagePageInfo clickOnSaveButton()
 	{
 		saveButton.click();
+		return this;
 	}
 	
 	 // Verify redirected URL
@@ -71,19 +76,22 @@ public WebDriver driver;
         }
     }
     
-    public void clickOnSearchButton()
+    public ManagePageInfo clickOnSearchButton()
     {
     	searchButton.click();
+    	return this;
     }
     
-    public void enterSerachTitleName(String searchName)
+    public ManagePageInfo enterSerachTitleName(String searchName)
     {
-    	searchTitle.sendKeys(searchName);;
+    	searchTitle.sendKeys(searchName);
+    	return this;
     }
     
-    public void clickOnSearch()
+    public ManagePageInfo clickOnSearch()
     {
     	search.click();
+    	return this;
     }
     
     public String firstCellDetails()

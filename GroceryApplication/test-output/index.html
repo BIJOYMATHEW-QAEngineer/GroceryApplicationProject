@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
+      <span class="top-banner-font-1">1 suite</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Suite" class="navigator-link">
-              <span class="suite-name border-failed">Suite</span>
+              <span class="suite-name border-passed">Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
-                    <span>C:\workspace\GroceryApplication\testng.xml</span>
+                    <span>C:\Users\Betcy Mathew\git\GroceryApplicationProject\GroceryApplication\testng.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,26 +92,26 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">2 methods, 2 failed,   </span>
+                    <span class="method-stats">2 methods,   2 passed</span>
                   </li>
                   <li>
-                    <span class="method-list-title failed">Failed methods</span>
-                    <span class="show-or-hide-methods failed">
-                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
-                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
                     </span>
-                    <div class="method-list-content failed suite-Suite">
+                    <div class="method-list-content passed suite-Suite">
                       <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="testScripts.ManageDeliveryBoyInfoTest" class="method navigator-link" hash-for-method="verifyAbleToAddNewDeliveryBoy">verifyAbleToAddNewDeliveryBoy</a> <!-- method navigator-link -->
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScripts.ManageInfoTest" class="method navigator-link" hash-for-method="verifyAbleToCreateNewPage">verifyAbleToCreateNewPage</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="testScripts.ManageDeliveryBoyInfoTest" class="method navigator-link" hash-for-method="verifyAbleToSearchDeliveryBoyDetails">verifyAbleToSearchDeliveryBoyDetails</a> <!-- method navigator-link -->
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScripts.ManageInfoTest" class="method navigator-link" hash-for-method="verifyUserAbleToSearchListPages">verifyUserAbleToSearchListPages</a> <!-- method navigator-link -->
                       </span>
                       <br/>
-                    </div> <!-- method-list-content failed suite-Suite -->
+                    </div> <!-- method-list-content passed suite-Suite -->
                   </li>
                 </ul>
               </div> <!-- suite-section-content -->
@@ -123,46 +123,32 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Suite" class="panel Suite">
-          <div class="suite-Suite-class-failed">
+          <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
-              <img src="failed.png"/>
-              <span class="class-name">testScripts.ManageDeliveryBoyInfoTest</span>
+              <img src="passed.png"/>
+              <span class="class-name">testScripts.ManageInfoTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="verifyAbleToAddNewDeliveryBoy">
-                  </a> <!-- verifyAbleToAddNewDeliveryBoy -->
-                  <span class="method-name">verifyAbleToAddNewDeliveryBoy</span>
-                  <div class="stack-trace">java.lang.NullPointerException: Cannot invoke &quot;pages.LoginPage.enterUserName(String)&quot; because &quot;this.lp&quot; is null
-	at testScripts.ManageDeliveryBoyInfoTest.verifyAbleToAddNewDeliveryBoy(ManageDeliveryBoyInfoTest.java:30)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 25 stack frames
-</div> <!-- stack-trace -->
-                  <em>
-(user is able to add new delivery boy)                  </em>
+                  <a name="verifyAbleToCreateNewPage">
+                  </a> <!-- verifyAbleToCreateNewPage -->
+                  <span class="method-name">verifyAbleToCreateNewPage</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="verifyAbleToSearchDeliveryBoyDetails">
-                  </a> <!-- verifyAbleToSearchDeliveryBoyDetails -->
-                  <span class="method-name">verifyAbleToSearchDeliveryBoyDetails</span>
-                  <div class="stack-trace">java.lang.AssertionError: Failed to get delivery boy details expected [test] but found [.........RESULT NOT FOUND.......]
-	at testScripts.ManageDeliveryBoyInfoTest.verifyAbleToSearchDeliveryBoyDetails(ManageDeliveryBoyInfoTest.java:80)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 30 stack frames
-</div> <!-- stack-trace -->
-                  <em>
-(user is able to search new delivery boy details)                  </em>
+                  <a name="verifyUserAbleToSearchListPages">
+                  </a> <!-- verifyUserAbleToSearchListPages -->
+                  <span class="method-name">verifyUserAbleToSearchListPages</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-failed -->
+          </div> <!-- suite-Suite-class-passed -->
         </div> <!-- panel Suite -->
         <div panel-name="test-xml-Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\workspace\GroceryApplication\testng.xml</span>
+            <span class="header-content">C:\Users\Betcy Mathew\git\GroceryApplicationProject\GroceryApplication\testng.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -175,7 +161,7 @@
   &lt;/listeners&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;testScripts.ManageDeliveryBoyInfoTest&quot;/&gt;
+      &lt;class name=&quot;testScripts.ManageInfoTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Test --&gt;
 &lt;/suite&gt; &lt;!-- Suite --&gt;
@@ -217,18 +203,18 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(2);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'verifyAbleToSearchDeliveryBoyDetails')
-data.setCell(0, 2, 'testScripts.ManageDeliveryBoyInfoTest')
-data.setCell(0, 3, 1973);
+data.setCell(0, 1, 'verifyAbleToCreateNewPage')
+data.setCell(0, 2, 'testScripts.ManageInfoTest')
+data.setCell(0, 3, 4780);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'verifyAbleToAddNewDeliveryBoy')
-data.setCell(1, 2, 'testScripts.ManageDeliveryBoyInfoTest')
-data.setCell(1, 3, 1774);
+data.setCell(1, 1, 'verifyUserAbleToSearchListPages')
+data.setCell(1, 2, 'testScripts.ManageInfoTest')
+data.setCell(1, 3, 2134);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 3 seconds</span>
+              <span class="suite-total-time">Total running time: 6 seconds</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -254,34 +240,30 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">testScripts.ManageDeliveryBoyInfoTest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">testScripts.ManageInfoTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">initialisebrowser(chrome)</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
-                <span class="method-name">verifyAbleToAddNewDeliveryBoy</span>
-                <span class="method-start">3216 ms</span>
+                <span class="method-name">verifyAbleToCreateNewPage</span>
+                <span class="method-start">3959 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
-                <span class="method-name">closeBrowser([TestResult name=verifyAbleToAddNewDeliveryBoy status=FAILURE method=ManageDeliveryBoyInfoTest.verif...)</span>
-                <span class="method-start">5010 ms</span>
+                <span class="method-name">closeBrowser([TestResult name=verifyAbleToCreateNewPage status=SUCCESS method=ManageInfoTest.verifyAbleToCreateNe...)</span>
+                <span class="method-start">8755 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">initialisebrowser(chrome)</span>
-                <span class="method-start">5118 ms</span>
+                <span class="method-start">8760 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
-                <span class="method-name">verifyAbleToSearchDeliveryBoyDetails</span>
-                <span class="method-start">8324 ms</span>
+                <span class="method-name">verifyUserAbleToSearchListPages</span>
+                <span class="method-start">11629 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
-                <span class="method-name">closeBrowser([TestResult name=verifyAbleToSearchDeliveryBoyDetails status=FAILURE method=ManageDeliveryBoyInfoTes...)</span>
-                <span class="method-start">10306 ms</span>
+                <span class="method-name">closeBrowser([TestResult name=verifyUserAbleToSearchListPages status=SUCCESS method=ManageInfoTest.verifyUserAble...)</span>
+                <span class="method-start">13766 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

@@ -55,7 +55,7 @@ public class AdminUserInfoPage {
 	
 	public AdminUserInfoPage userTypeDropdown()
 	{
-		pUtiles.selectDropdownWithText(userType, "Staff");
+		pUtiles.selectDropdownWithText(userType,"Staff");
 		return this;
 	
 	}
@@ -85,7 +85,7 @@ public AdminUserInfoPage userSearchField(String usname)
 
 public AdminUserInfoPage userSearchDropDown()
 {
-	pUtiles.selectDropdownWithText(userSearch, "Staff");
+	pUtiles.selectDropdownWithText(userSearchType, "Staff");
 	return this;
 }
 

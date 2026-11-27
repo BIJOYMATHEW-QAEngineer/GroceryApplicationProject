@@ -8,13 +8,13 @@
 	<test thread-count="5" name="Test">
 		<classes>
 
-			<class name="testScripts.ManageDeliveryBoyInfoTest">
-
-		<!-- 	<methods> 
-					<include name="verifyUserLoginWithValidCredentials"></include>
+			<class name="testScripts.ManageInfoTest">
+<!-- 
+			<methods> 
+					<include name="verifyWetherAbleToUserSearch"></include>
 					
-				</methods>-->
-				
+				</methods>
+				-->
 			
 				</class>
 			

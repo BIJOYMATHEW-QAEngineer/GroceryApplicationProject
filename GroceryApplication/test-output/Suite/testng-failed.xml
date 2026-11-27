@@ -7,14 +7,13 @@
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="testScripts.ManageDeliveryBoyInfoTest">
+      <class name="testScripts.ManageInfoTest">
         <methods>
-          <include name="verifyAbleToAddNewDeliveryBoy"/>
-          <include name="verifyAbleToSearchDeliveryBoyDetails"/>
+          <include name="verifyUserAbleToSearchListPages"/>
           <include name="closeBrowser"/>
           <include name="initialisebrowser"/>
         </methods>
-      </class> <!-- testScripts.ManageDeliveryBoyInfoTest -->
+      </class> <!-- testScripts.ManageInfoTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

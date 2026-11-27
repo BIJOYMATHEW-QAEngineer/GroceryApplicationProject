@@ -52,9 +52,9 @@ public class HomePage {
 		
 	}
 	
-	public ManageDeliveryBoyPageInfo clickOnManagePageInfo()
+	public ManagePageInfo clickOnManagePageInfo()
 	{
 		managePageInfo.click();
-		return new ManageDeliveryBoyPageInfo(driver);
+		return new ManagePageInfo(driver);
 	}
 }
